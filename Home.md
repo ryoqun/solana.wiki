@@ -1,1 +1,1 @@
-Welcome to the solana wiki!
+<title>Welcome to the solana wiki!</title>
