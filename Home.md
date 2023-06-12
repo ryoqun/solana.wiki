@@ -1,3 +1,4 @@
+
 # Feature Gate Activation Schedule
 
 The scheduling of feature gate activations is be based on the following principles:
@@ -41,9 +42,29 @@ Given the following schedule:
 ## Version Floor
 The version floor is the current minimum supported software version for a cluster. As new feature gates are activated, the version floor is raised to match the software release that the feature gate shipped in.
 
+<img style="color: red; width: 500px;" src="aaa.png">aaaa</img>
+
+<div style="color: red;">
+
 | Testnet  | Devnet   | Mainnet Beta |
 | :------: | :------: | :----------: |
 | v1.14.18  | v1.14.10  | v1.14.0      |
+
+</div>
+
+ccccc
+<svg id="aa">
+</svg>
+dd
+
+
+<div align="left">
+      <a href="testest">
+         <img src="#aa" width="1200"/>
+      </a>
+</div>
+
+
 
 ## Current Schedule
 ### Pending Mainnet Beta activation
